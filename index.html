@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eliška Hroníková - Portfolio</title>
+    <link rel="stylesheet" href="portfolio-styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Fira+Sans+Condensed:300,400"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header class="header">
+        <div class="logo">
+          <div class="logo-circles">
+            <div class="logo-circle-outer"></div>
+            <div class="logo-circle-blur"></div>
+          </div>
+          <div class="logo-text">EH</div>
+        </div>
+
+        <nav class="nav">
+          <a href="#about" class="nav-link">O mně</a>
+          <a href="#projects" class="nav-link">Projekty</a>
+        </nav>
+
+        <button class="btn btn-primary">Jsme v kontaktu</button>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-content">
+          <div class="hero-left">
+            <div class="hero-text">
+              <h1 class="hero-title">NAVRHUJI WEB<br />PRO FUNKČNOST</h1>
+            </div>
+
+            <div class="hero-subtitle">UX jako proces.</div>
+
+            <button class="btn btn-outline">Pojďme se propojit</button>
+          </div>
+
+          <img class="hero-image" alt="Bulb" src="bulb-1.png" />
+        </div>
+
+        <div class="hero-arrow">
+          <img class="arrow-icon" alt="Arrow" src="arrow-1.svg" />
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section about-section">
+        <h2 class="section-title">Kdo jsem? Eliška</h2>
+
+        <div class="about-content">
+          <img class="about-image" alt="Foto me" src="foto-me.svg" />
+
+          <div class="about-text">
+            <p class="paragraph">
+              Ve své práci vycházím ze srozumitelné komunikace, porozumění
+              uživatelům a z požadavků a cílů klienta.
+            </p>
+            <p class="paragraph">
+              Mám zkušenosti z oblasti marketingu a komunikace s klienty, díky
+              kterým přemýšlím nad designem nejen vizuálně, ale i strategicky –
+              vnímám kontext značky, obsah i to, jak uživatelé webem skutečně
+              procházejí.
+            </p>
+            <p class="paragraph">
+              Navrhuji přehledná a funkční rozhraní, která vedou uživatele
+              přirozeně k cíli a podporují záměr klienta. Věřím v jednoduchost,
+              logickou strukturu a rozhodnutí podložená UX myšlením.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section projects-section">
+        <h2 class="section-title">Projekty místo slov.</h2>
+
+        <!-- Mobile App -->
+        <div class="project-group">
+          <h3 class="project-subtitle">Mobilní aplikace</h3>
+          <div class="mobile-screens">
+            <img
+              class="mobile-screen"
+              alt="Splash screen"
+              src="splash-screen.png"
+            />
+            <img
+              class="mobile-screen"
+              alt="Uvodni stranka"
+              src="uvodni-stranka.png"
+            />
+            <img class="mobile-screen" alt="Detail" src="detail.png" />
+            <img
+              class="mobile-screen"
+              alt="Interakcni screen"
+              src="interakcni-screen.png"
+            />
+          </div>
+        </div>
+
+        <!-- Banner and Moodboard -->
+        <div class="project-group">
+          <div class="project-row">
+            <div class="project-item">
+              <h3 class="project-subtitle">Banner MŠ</h3>
+              <img
+                class="project-image-large"
+                alt="Banner m"
+                src="banner.png"
+              />
+            </div>
+
+            <div class="project-item">
+              <h3 class="project-subtitle">Moodboard</h3>
+              <img
+                class="project-image-medium"
+                alt="Moodboard"
+                src="moodboard.png"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Wireframe -->
+        <div class="project-group">
+          <h3 class="project-subtitle">Wireframe</h3>
+          <div class="wireframe-group">
+            <img
+              class="wireframe-desktop"
+              alt="Wireframe"
+              src="wireframe-1.png"
+            />
+            <img
+              class="wireframe-phone"
+              alt="Wireframe phone"
+              src="wireframe-phone.png"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section contact-section">
+        <h2 class="section-title">... a co vymyslíme s Vaším projektem?</h2>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label class="form-label">Jméno a příjmení:</label>
+            <input
+              type="text"
+              class="form-input"
+              placeholder="Například Jan Novák"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">E-mail:</label>
+            <input
+              type="email"
+              class="form-input"
+              placeholder="Například jan.novak@jan.novak.cz"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Poznámka:</label>
+            <textarea
+              class="form-textarea"
+              placeholder="Sem můžete napsat svoji poznámku"
+            ></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary">
+              Jsme v kontaktu
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-item">
+          <svg
+            class="footer-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="48"
+            height="48"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <div class="footer-text">PRAHA</div>
+          <div class="footer-text">... nebo se potkáme online?</div>
+        </div>
+
+        <div class="footer-item">
+          <svg
+            class="footer-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="48"
+            height="48"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m22 2-7 20-4-9-9-4Z" />
+            <path d="M22 2 11 13" />
+          </svg>
+          <div class="footer-text">HronikovaEliska@gmail.com</div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert("Formulář byl odeslán! (Toto je demo verze)");
+        });
+
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
